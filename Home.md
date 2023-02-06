@@ -1,4 +1,4 @@
-This is a wiki detailing scripts and pipeliens used for the **"[Full-length transcript sequencing of human and mouse identifies widespread isoform diversity and alternative splicing in the cerebral cortex](https://www.sciencedirect.com/science/article/pii/S2211124721015047?via%3Dihub#da0010)"** by SK.Leung, A.R.Jeffries,..E.Hannon,J.Mill.
+This is a wiki detailing scripts and pipelines used for the **"[Full-length transcript sequencing of human and mouse identifies widespread isoform diversity and alternative splicing in the cerebral cortex](https://www.sciencedirect.com/science/article/pii/S2211124721015047?via%3Dihub#da0010)"** by SK.Leung, A.R.Jeffries,..E.Hannon,J.Mill.
 
 <img src="https://github.com/SziKayLeung/Whole_Transcriptome_Paper/blob/main/Utilities/Images/bioinformatics_pipeline.png" width="545" height="600">
 
